@@ -1,0 +1,611 @@
+00:00:08.590973 VirtualBox VM 7.2.6 r172322 win.amd64 (Jan 30 2026 17:17:49) release log
+00:00:08.590975 Log opened 2026-03-24T19:18:37.183878500Z
+00:00:08.590975 Build Type: release
+00:00:08.590976 OS Product: Windows 11
+00:00:08.600512 OS Release: 10.0.26200.7705
+00:00:08.600516 OS Service Pack: 
+00:00:08.725348 DMI Product Name: System Product Name
+00:00:08.728465 DMI Product Version: System Version
+00:00:08.728470 Firmware type: UEFI
+00:00:08.728790 Secure Boot: Disabled
+00:00:08.728796 Host RAM: 16177MB (15.7GB) total, 11520MB (11.2GB) available
+00:00:08.728797 Executable: C:\Program Files\VirtualBoxVM.exe
+00:00:08.728798 Process ID: 7992
+00:00:08.728798 Package type: WINDOWS_64BITS_GENERIC
+00:00:08.728798 Windows Features:
+00:00:08.728799   Core Isolation (Memory Integrity): Not supported
+00:00:08.729628 Installed Extension Packs:
+00:00:08.729650   None installed!
+00:00:08.730096 Console: Machine state changed to 'Starting'
+00:00:08.730333 GUI: Qt version: 6.8.0
+00:00:08.730360 GUI: HID LEDs sync is enabled
+00:00:08.735362 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:08.761477 GUI: Cannot notify guest about VM window out-of-focus event
+00:00:08.776647 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:08.952748 SUP: seg #0: R   0x00000000 LB 0x00001000
+00:00:08.952780 SUP: seg #1: R X 0x00001000 LB 0x00204000
+00:00:08.952787 SUP: seg #2: R   0x00205000 LB 0x00053000
+00:00:08.952794 SUP: seg #3: RW  0x00258000 LB 0x00013000
+00:00:08.952799 SUP: seg #4: R   0x0026b000 LB 0x00013000
+00:00:08.952808 SUP: seg #5: RW  0x0027e000 LB 0x00004000
+00:00:08.952813 SUP: seg #6: R   0x00282000 LB 0x00007000
+00:00:08.952822 SUP: seg #7: R X 0x00289000 LB 0x00002000
+00:00:08.952832 SUP: seg #8: R   0x0028b000 LB 0x00007000
+00:00:08.954057 SUP: Loaded VMMR0.r0 (C:\Program Files/VMMR0.r0) at 0xXXXXXXXXXXXXXXXX - ModuleInit at XXXXXXXXXXXXXXXX and ModuleTerm at XXXXXXXXXXXXXXXX using the native ring-0 loader
+00:00:08.954082 SUP: VMMR0EntryEx located at XXXXXXXXXXXXXXXX and VMMR0EntryFast at XXXXXXXXXXXXXXXX
+00:00:08.954089 SUP: windbg> .reload /f C:\Program Files/VMMR0.r0=0xXXXXXXXXXXXXXXXX
+00:00:08.955766 Guest architecture: x86
+00:00:08.955833 Guest OS type: 'Debian_64'
+00:00:08.956200 fHMForced=true - No raw-mode support in this build!
+00:00:08.956217 Using execution engine 1
+00:00:08.958482 File system of 'D:/Descargas Opera/debian-13.4.0-amd64-netinst.iso' (DVD) is ntfs
+00:00:08.959509 File system of 'E:\Linux_Debian\Linux_Debian.vdi' is ntfs
+00:00:08.969997 Shared Clipboard: Initialized OLE
+00:00:08.970039 Shared Clipboard: Service loaded
+00:00:08.970051 Shared Clipboard: Mode: Off
+00:00:08.970092 Shared Clipboard: Service running in normal mode
+00:00:08.977116 Drag and drop service loaded
+00:00:08.977134 Drag and drop mode: Off
+00:00:08.977763 Audio: Detected default audio driver type is 'HostAudioWas'
+00:00:08.980152 ************************* CFGM dump *************************
+00:00:08.980162 [/] (level 0)
+00:00:08.980164   CpuExecutionCap   <integer> = 0x0000000000000064 (100)
+00:00:08.980165   EnablePAE         <integer> = 0x0000000000000001 (1)
+00:00:08.980166   HMEnabled         <integer> = 0x0000000000000001 (1)
+00:00:08.980166   MemBalloonSize    <integer> = 0x0000000000000000 (0, 0 B)
+00:00:08.980169   Name              <string>  = "Linux/Debian" (cb=13)
+00:00:08.980170   NumCPUs           <integer> = 0x0000000000000002 (2)
+00:00:08.980170   PageFusionAllowed <integer> = 0x0000000000000000 (0)
+00:00:08.980170   RamHoleSize       <integer> = 0x0000000020000000 (536 870 912, 512.0 MiB)
+00:00:08.980171   RamSize           <integer> = 0x0000000100000000 (4 294 967 296, 4.0 GiB)
+00:00:08.980172   TimerMillies      <integer> = 0x000000000000000a (10)
+00:00:08.980172   UUID              <bytes>   = "f0 51 46 55 d2 02 6a 42 95 fb ef 09 22 dd 6f da" (cb=16)
+00:00:08.980174 
+00:00:08.980174 [/CPUM/] (level 1)
+00:00:08.980175   Enable64bit        <integer> = 0x0000000000000001 (1)
+00:00:08.980175   GuestCpuName       <string>  = "host" (cb=5)
+00:00:08.980176   NestedHWVirt       <integer> = 0x0000000000000000 (0)
+00:00:08.980176   PortableCpuIdLevel <integer> = 0x0000000000000000 (0)
+00:00:08.980176   SpecCtrl           <integer> = 0x0000000000000000 (0)
+00:00:08.980177 
+00:00:08.980177 [/CPUM/IsaExts/] (level 2)
+00:00:08.980177 
+00:00:08.980178 [/DBGC/] (level 1)
+00:00:08.980178   GlobalInitScript <string>  = "C:\Users\marti\.VirtualBox/dbgc-init" (cb=37)
+00:00:08.980178   HistoryFile      <string>  = "C:\Users\marti\.VirtualBox/dbgc-history" (cb=40)
+00:00:08.980179   LocalInitScript  <string>  = "E:\Linux_Debian/dbgc-init" (cb=26)
+00:00:08.980179 
+00:00:08.980179 [/DBGF/] (level 1)
+00:00:08.980179   Path <string>  = "E:\Linux_Debian/debug/;E:\Linux_Debian/;cache*E:\Linux_Debian/dbgcache/;C:\Users\marti\" (cb=88)
+00:00:08.980180 
+00:00:08.980180 [/Devices/] (level 1)
+00:00:08.980180 
+00:00:08.980180 [/Devices/3c501/] (level 2)
+00:00:08.980180 
+00:00:08.980180 [/Devices/8237A/] (level 2)
+00:00:08.980181 
+00:00:08.980181 [/Devices/8237A/0/] (level 3)
+00:00:08.980181   Trusted <integer> = 0x0000000000000001 (1)
+00:00:08.980182 
+00:00:08.980182 [/Devices/GIMDev/] (level 2)
+00:00:08.980182 
+00:00:08.980182 [/Devices/GIMDev/0/] (level 3)
+00:00:08.980183   Trusted <integer> = 0x0000000000000001 (1)
+00:00:08.980183 
+00:00:08.980183 [/Devices/VMMDev/] (level 2)
+00:00:08.980183 
+00:00:08.980184 [/Devices/VMMDev/0/] (level 3)
+00:00:08.980184   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:08.980185   PCIDeviceNo   <integer> = 0x0000000000000004 (4)
+00:00:08.980185   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:08.980185   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:08.980186 
+00:00:08.980186 [/Devices/VMMDev/0/Config/] (level 4)
+00:00:08.980186   GuestCoreDumpDir <string>  = "E:\Linux_Debian\Snapshots" (cb=26)
+00:00:08.980187 
+00:00:08.980187 [/Devices/VMMDev/0/LUN#0/] (level 4)
+00:00:08.980187   Driver <string>  = "HGCM" (cb=5)
+00:00:08.980188 
+00:00:08.980188 [/Devices/VMMDev/0/LUN#0/Config/] (level 5)
+00:00:08.980188 
+00:00:08.980188 [/Devices/VMMDev/0/LUN#999/] (level 4)
+00:00:08.980189   Driver <string>  = "MainStatus" (cb=11)
+00:00:08.980189 
+00:00:08.980189 [/Devices/VMMDev/0/LUN#999/Config/] (level 5)
+00:00:08.980190   First                <integer> = 0x0000000000000000 (0)
+00:00:08.980191   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:08.980191   Last                 <integer> = 0x0000000000000000 (0)
+00:00:08.980192   iLedSet              <integer> = 0x0000000000000006 (6)
+00:00:08.980192 
+00:00:08.980192 [/Devices/acpi/] (level 2)
+00:00:08.980192 
+00:00:08.980192 [/Devices/acpi/0/] (level 3)
+00:00:08.980193   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:08.980193   PCIDeviceNo   <integer> = 0x0000000000000007 (7)
+00:00:08.980193   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:08.980194   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:08.980194 
+00:00:08.980194 [/Devices/acpi/0/Config/] (level 4)
+00:00:08.980195   CpuHotPlug          <integer> = 0x0000000000000000 (0)
+00:00:08.980195   FdcEnabled          <integer> = 0x0000000000000000 (0)
+00:00:08.980197   HostBusPciAddress   <integer> = 0x0000000000000000 (0)
+00:00:08.980197   HpetEnabled         <integer> = 0x0000000000000000 (0)
+00:00:08.980198   IOAPIC              <integer> = 0x0000000000000001 (1)
+00:00:08.980198   IocPciAddress       <integer> = 0x0000000000010000 (65 536)
+00:00:08.980198   NumCPUs             <integer> = 0x0000000000000002 (2)
+00:00:08.980199   Parallel0IoPortBase <integer> = 0x0000000000000000 (0)
+00:00:08.980199   Parallel0Irq        <integer> = 0x0000000000000000 (0)
+00:00:08.980199   Parallel1IoPortBase <integer> = 0x0000000000000000 (0)
+00:00:08.980200   Parallel1Irq        <integer> = 0x0000000000000000 (0)
+00:00:08.980200   Serial0IoPortBase   <integer> = 0x0000000000000000 (0)
+00:00:08.980200   Serial0Irq          <integer> = 0x0000000000000000 (0)
+00:00:08.980200   Serial1IoPortBase   <integer> = 0x0000000000000000 (0)
+00:00:08.980201   Serial1Irq          <integer> = 0x0000000000000000 (0)
+00:00:08.980201   ShowCpu             <integer> = 0x0000000000000001 (1)
+00:00:08.980201   ShowRtc             <integer> = 0x0000000000000000 (0)
+00:00:08.980202   SmcEnabled          <integer> = 0x0000000000000000 (0)
+00:00:08.980202 
+00:00:08.980202 [/Devices/acpi/0/LUN#0/] (level 4)
+00:00:08.980202   Driver <string>  = "ACPIHost" (cb=9)
+00:00:08.980203 
+00:00:08.980203 [/Devices/acpi/0/LUN#0/Config/] (level 5)
+00:00:08.980203 
+00:00:08.980203 [/Devices/acpi/0/LUN#1/] (level 4)
+00:00:08.980204   Driver <string>  = "ACPICpu" (cb=8)
+00:00:08.980204 
+00:00:08.980204 [/Devices/acpi/0/LUN#1/Config/] (level 5)
+00:00:08.980204 
+00:00:08.980205 [/Devices/ahci/] (level 2)
+00:00:08.980205 
+00:00:08.980205 [/Devices/ahci/0/] (level 3)
+00:00:08.980206   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:08.980206   PCIDeviceNo   <integer> = 0x000000000000000d (13)
+00:00:08.980207   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:08.980207   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:08.980207 
+00:00:08.980207 [/Devices/ahci/0/Config/] (level 4)
+00:00:08.980208   Bootable  <integer> = 0x0000000000000001 (1)
+00:00:08.980208   PortCount <integer> = 0x0000000000000001 (1)
+00:00:08.980208 
+00:00:08.980209 [/Devices/ahci/0/Config/Port0/] (level 5)
+00:00:08.980209   Hotpluggable <integer> = 0x0000000000000000 (0)
+00:00:08.980209 
+00:00:08.980209 [/Devices/ahci/0/LUN#0/] (level 4)
+00:00:08.980210   Driver <string>  = "VD" (cb=3)
+00:00:08.980210 
+00:00:08.980210 [/Devices/ahci/0/LUN#0/Config/] (level 5)
+00:00:08.980211   BlockCache <integer> = 0x0000000000000001 (1)
+00:00:08.980211   Format     <string>  = "VDI" (cb=4)
+00:00:08.980212   Mountable  <integer> = 0x0000000000000000 (0)
+00:00:08.980212   Path       <string>  = "E:\Linux_Debian\Linux_Debian.vdi" (cb=33)
+00:00:08.980213   Type       <string>  = "HardDisk" (cb=9)
+00:00:08.980213   UseNewIo   <integer> = 0x0000000000000001 (1)
+00:00:08.980213 
+00:00:08.980213 [/Devices/ahci/0/LUN#0/Config/VDConfig/] (level 6)
+00:00:08.980214   AllocationBlockSize <string>  = "1048576" (cb=8)
+00:00:08.980214 
+00:00:08.980214 [/Devices/ahci/0/LUN#999/] (level 4)
+00:00:08.980215   Driver <string>  = "MainStatus" (cb=11)
+00:00:08.980215 
+00:00:08.980215 [/Devices/ahci/0/LUN#999/Config/] (level 5)
+00:00:08.980216   DeviceInstance       <string>  = "ahci/0" (cb=7)
+00:00:08.980216   First                <integer> = 0x0000000000000000 (0)
+00:00:08.980217   HasMediumAttachments <integer> = 0x0000000000000001 (1)
+00:00:08.980217   Last                 <integer> = 0x0000000000000000 (0)
+00:00:08.980217   iLedSet              <integer> = 0x0000000000000004 (4)
+00:00:08.980218 
+00:00:08.980218 [/Devices/apic/] (level 2)
+00:00:08.980218 
+00:00:08.980218 [/Devices/apic/0/] (level 3)
+00:00:08.980219   Trusted <integer> = 0x0000000000000001 (1)
+00:00:08.980219 
+00:00:08.980219 [/Devices/apic/0/Config/] (level 4)
+00:00:08.980220   IOAPIC  <integer> = 0x0000000000000001 (1)
+00:00:08.980220   Mode    <integer> = 0x0000000000000003 (3)
+00:00:08.980220   NumCPUs <integer> = 0x0000000000000002 (2)
+00:00:08.980222 
+00:00:08.980222 [/Devices/dp8390/] (level 2)
+00:00:08.980222 
+00:00:08.980222 [/Devices/e1000/] (level 2)
+00:00:08.980223 
+00:00:08.980223 [/Devices/e1000/0/] (level 3)
+00:00:08.980224   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:08.980224   PCIDeviceNo   <integer> = 0x0000000000000003 (3)
+00:00:08.980224   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:08.980224   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:08.980225 
+00:00:08.980225 [/Devices/e1000/0/Config/] (level 4)
+00:00:08.980226   AdapterType    <integer> = 0x0000000000000000 (0)
+00:00:08.980226   CableConnected <integer> = 0x0000000000000001 (1)
+00:00:08.980226   LineSpeed      <integer> = 0x0000000000000000 (0)
+00:00:08.980226   MAC            <bytes>   = "08 00 27 fe e5 23" (cb=6)
+00:00:08.980227 
+00:00:08.980227 [/Devices/e1000/0/LUN#0/] (level 4)
+00:00:08.980228   Driver <string>  = "NAT" (cb=4)
+00:00:08.980228 
+00:00:08.980228 [/Devices/e1000/0/LUN#0/Config/] (level 5)
+00:00:08.980230   AliasMode          <integer> = 0x0000000000000000 (0)
+00:00:08.980230   DNSProxy           <integer> = 0x0000000000000000 (0)
+00:00:08.980230   EnableTFTP         <integer> = 0x0000000000000000 (0)
+00:00:08.980231   ForwardBroadcast   <integer> = 0x0000000000000000 (0)
+00:00:08.980231   LocalhostReachable <integer> = 0x0000000000000000 (0)
+00:00:08.980231   Network            <string>  = "10.0.2.0/24" (cb=12)
+00:00:08.980232   PassDomain         <integer> = 0x0000000000000001 (1)
+00:00:08.980232   UseHostResolver    <integer> = 0x0000000000000000 (0)
+00:00:08.980232 
+00:00:08.980232 [/Devices/e1000/0/LUN#999/] (level 4)
+00:00:08.980233   Driver <string>  = "MainStatus" (cb=11)
+00:00:08.980233 
+00:00:08.980233 [/Devices/e1000/0/LUN#999/Config/] (level 5)
+00:00:08.980234   First                <integer> = 0x0000000000000000 (0)
+00:00:08.980235   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:08.980235   Last                 <integer> = 0x0000000000000000 (0)
+00:00:08.980235   iLedSet              <integer> = 0x0000000000000005 (5)
+00:00:08.980236 
+00:00:08.980236 [/Devices/i8254/] (level 2)
+00:00:08.980236 
+00:00:08.980236 [/Devices/i8254/0/] (level 3)
+00:00:08.980236 
+00:00:08.980237 [/Devices/i8254/0/Config/] (level 4)
+00:00:08.980237 
+00:00:08.980237 [/Devices/i8259/] (level 2)
+00:00:08.980237 
+00:00:08.980237 [/Devices/i8259/0/] (level 3)
+00:00:08.980238   Trusted <integer> = 0x0000000000000001 (1)
+00:00:08.980238 
+00:00:08.980238 [/Devices/i8259/0/Config/] (level 4)
+00:00:08.980239 
+00:00:08.980239 [/Devices/ichac97/] (level 2)
+00:00:08.980239 
+00:00:08.980239 [/Devices/ichac97/0/] (level 3)
+00:00:08.980240   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:08.980240   PCIDeviceNo   <integer> = 0x0000000000000005 (5)
+00:00:08.980240   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:08.980240   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:08.980241 
+00:00:08.980241 [/Devices/ichac97/0/AudioConfig/] (level 4)
+00:00:08.980241 
+00:00:08.980241 [/Devices/ichac97/0/Config/] (level 4)
+00:00:08.980242   Codec        <string>  = "AD1980" (cb=7)
+00:00:08.980242   DebugEnabled <integer> = 0x0000000000000000 (0)
+00:00:08.980242 
+00:00:08.980242 [/Devices/ichac97/0/LUN#0/] (level 4)
+00:00:08.980243   Driver <string>  = "AUDIO" (cb=6)
+00:00:08.980243 
+00:00:08.980243 [/Devices/ichac97/0/LUN#0/AttachedDriver/] (level 5)
+00:00:08.980244   Driver <string>  = "HostAudioWas" (cb=13)
+00:00:08.980244 
+00:00:08.980244 [/Devices/ichac97/0/LUN#0/AttachedDriver/Config/] (level 6)
+00:00:08.980244   VmName <string>  = "Linux/Debian" (cb=13)
+00:00:08.980245   VmUuid <string>  = "554651f0-02d2-426a-95fb-ef0922dd6fda" (cb=37)
+00:00:08.980245 
+00:00:08.980245 [/Devices/ichac97/0/LUN#0/Config/] (level 5)
+00:00:08.980245   DriverName    <string>  = "HostAudioWas" (cb=13)
+00:00:08.980246   InputEnabled  <integer> = 0x0000000000000000 (0)
+00:00:08.980246   OutputEnabled <integer> = 0x0000000000000001 (1)
+00:00:08.980246 
+00:00:08.980248 [/Devices/ichac97/0/LUN#1/] (level 4)
+00:00:08.980248   Driver <string>  = "AUDIO" (cb=6)
+00:00:08.980248 
+00:00:08.980248 [/Devices/ichac97/0/LUN#2/] (level 4)
+00:00:08.980249   Driver <string>  = "AUDIO" (cb=6)
+00:00:08.980249 
+00:00:08.980249 [/Devices/ioapic/] (level 2)
+00:00:08.980249 
+00:00:08.980250 [/Devices/ioapic/0/] (level 3)
+00:00:08.980250   Trusted <integer> = 0x0000000000000001 (1)
+00:00:08.980250 
+00:00:08.980250 [/Devices/ioapic/0/Config/] (level 4)
+00:00:08.980251   NumCPUs <integer> = 0x0000000000000002 (2)
+00:00:08.980251 
+00:00:08.980251 [/Devices/mc146818/] (level 2)
+00:00:08.980252 
+00:00:08.980252 [/Devices/mc146818/0/] (level 3)
+00:00:08.980252 
+00:00:08.980252 [/Devices/mc146818/0/Config/] (level 4)
+00:00:08.980253   UseUTC <integer> = 0x0000000000000001 (1)
+00:00:08.980253 
+00:00:08.980253 [/Devices/parallel/] (level 2)
+00:00:08.980254 
+00:00:08.980254 [/Devices/pcarch/] (level 2)
+00:00:08.980254 
+00:00:08.980254 [/Devices/pcarch/0/] (level 3)
+00:00:08.980255   Trusted <integer> = 0x0000000000000001 (1)
+00:00:08.980255 
+00:00:08.980255 [/Devices/pcarch/0/Config/] (level 4)
+00:00:08.980256 
+00:00:08.980256 [/Devices/pcbios/] (level 2)
+00:00:08.980256 
+00:00:08.980256 [/Devices/pcbios/0/] (level 3)
+00:00:08.980257   Trusted <integer> = 0x0000000000000001 (1)
+00:00:08.980257 
+00:00:08.980257 [/Devices/pcbios/0/Config/] (level 4)
+00:00:08.980259   APIC               <integer> = 0x0000000000000001 (1)
+00:00:08.980259   BootDevice0        <string>  = "FLOPPY" (cb=7)
+00:00:08.980259   BootDevice1        <string>  = "DVD" (cb=4)
+00:00:08.980260   BootDevice2        <string>  = "IDE" (cb=4)
+00:00:08.980260   BootDevice3        <string>  = "NONE" (cb=5)
+00:00:08.980260   DmiSystemSerial    <string>  = "VirtualBox-<DmiSystemUuid>" (cb=27)
+00:00:08.980261   FloppyDevice       <string>  = "i82078" (cb=7)
+00:00:08.980261   HardDiskDevice     <string>  = "piix3ide" (cb=9)
+00:00:08.980262   IOAPIC             <integer> = 0x0000000000000001 (1)
+00:00:08.980262   McfgBase           <integer> = 0x0000000000000000 (0)
+00:00:08.980262   McfgLength         <integer> = 0x0000000000000000 (0)
+00:00:08.980263   NumCPUs            <integer> = 0x0000000000000002 (2)
+00:00:08.980263   PXEDebug           <integer> = 0x0000000000000000 (0)
+00:00:08.980263   SataHardDiskDevice <string>  = "ahci" (cb=5)
+00:00:08.980264   SataLUN1           <integer> = 0x0000000000000000 (0)
+00:00:08.980264   UUID               <bytes>   = "f0 51 46 55 d2 02 6a 42 95 fb ef 09 22 dd 6f da" (cb=16)
+00:00:08.980265   UuidLe             <integer> = 0x0000000000000001 (1)
+00:00:08.980265 
+00:00:08.980265 [/Devices/pcbios/0/Config/NetBoot/] (level 5)
+00:00:08.980266 
+00:00:08.980266 [/Devices/pcbios/0/Config/NetBoot/0/] (level 6)
+00:00:08.980267   NIC           <integer> = 0x0000000000000000 (0)
+00:00:08.980267   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:08.980267   PCIDeviceNo   <integer> = 0x0000000000000003 (3)
+00:00:08.980267   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:08.980268 
+00:00:08.980268 [/Devices/pci/] (level 2)
+00:00:08.980268 
+00:00:08.980268 [/Devices/pci/0/] (level 3)
+00:00:08.980269   Trusted <integer> = 0x0000000000000001 (1)
+00:00:08.980269 
+00:00:08.980269 [/Devices/pci/0/Config/] (level 4)
+00:00:08.980270   IOAPIC <integer> = 0x0000000000000001 (1)
+00:00:08.980270 
+00:00:08.980270 [/Devices/pcibridge/] (level 2)
+00:00:08.980270 
+00:00:08.980270 [/Devices/pckbd/] (level 2)
+00:00:08.980271 
+00:00:08.980271 [/Devices/pckbd/0/] (level 3)
+00:00:08.980271   Trusted <integer> = 0x0000000000000001 (1)
+00:00:08.980272 
+00:00:08.980272 [/Devices/pckbd/0/Config/] (level 4)
+00:00:08.980272 
+00:00:08.980272 [/Devices/pckbd/0/LUN#0/] (level 4)
+00:00:08.980273   Driver <string>  = "KeyboardQueue" (cb=14)
+00:00:08.980273 
+00:00:08.980273 [/Devices/pckbd/0/LUN#0/AttachedDriver/] (level 5)
+00:00:08.980274   Driver <string>  = "MainKeyboard" (cb=13)
+00:00:08.980274 
+00:00:08.980274 [/Devices/pckbd/0/LUN#0/Config/] (level 5)
+00:00:08.980276   QueueSize <integer> = 0x0000000000000040 (64, 64 B)
+00:00:08.980276 
+00:00:08.980276 [/Devices/pckbd/0/LUN#1/] (level 4)
+00:00:08.980277   Driver <string>  = "MouseQueue" (cb=11)
+00:00:08.980277 
+00:00:08.980277 [/Devices/pckbd/0/LUN#1/AttachedDriver/] (level 5)
+00:00:08.980278   Driver <string>  = "MainMouse" (cb=10)
+00:00:08.980278 
+00:00:08.980278 [/Devices/pckbd/0/LUN#1/Config/] (level 5)
+00:00:08.980279   QueueSize <integer> = 0x0000000000000080 (128, 128 B)
+00:00:08.980279 
+00:00:08.980279 [/Devices/pcnet/] (level 2)
+00:00:08.980280 
+00:00:08.980280 [/Devices/piix3ide/] (level 2)
+00:00:08.980280 
+00:00:08.980280 [/Devices/piix3ide/0/] (level 3)
+00:00:08.980281   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:08.980281   PCIDeviceNo   <integer> = 0x0000000000000001 (1)
+00:00:08.980281   PCIFunctionNo <integer> = 0x0000000000000001 (1)
+00:00:08.980282   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:08.980282 
+00:00:08.980282 [/Devices/piix3ide/0/Config/] (level 4)
+00:00:08.980283   Type <string>  = "PIIX4" (cb=6)
+00:00:08.980283 
+00:00:08.980283 [/Devices/piix3ide/0/LUN#0/] (level 4)
+00:00:08.980283   Driver <string>  = "VD" (cb=3)
+00:00:08.980284 
+00:00:08.980284 [/Devices/piix3ide/0/LUN#0/Config/] (level 5)
+00:00:08.980285   Format    <string>  = "RAW" (cb=4)
+00:00:08.980285   Mountable <integer> = 0x0000000000000001 (1)
+00:00:08.980285   Path      <string>  = "D:/Descargas Opera/debian-13.4.0-amd64-netinst.iso" (cb=51)
+00:00:08.980286   ReadOnly  <integer> = 0x0000000000000001 (1)
+00:00:08.980286   Type      <string>  = "DVD" (cb=4)
+00:00:08.980286 
+00:00:08.980286 [/Devices/piix3ide/0/LUN#999/] (level 4)
+00:00:08.980287   Driver <string>  = "MainStatus" (cb=11)
+00:00:08.980287 
+00:00:08.980287 [/Devices/piix3ide/0/LUN#999/Config/] (level 5)
+00:00:08.980288   DeviceInstance       <string>  = "piix3ide/0" (cb=11)
+00:00:08.980288   First                <integer> = 0x0000000000000000 (0)
+00:00:08.980289   HasMediumAttachments <integer> = 0x0000000000000001 (1)
+00:00:08.980289   Last                 <integer> = 0x0000000000000003 (3)
+00:00:08.980289   iLedSet              <integer> = 0x0000000000000003 (3)
+00:00:08.980290 
+00:00:08.980290 [/Devices/serial/] (level 2)
+00:00:08.980290 
+00:00:08.980290 [/Devices/usb-ehci/] (level 2)
+00:00:08.980291 
+00:00:08.980291 [/Devices/usb-ehci/0/] (level 3)
+00:00:08.980292   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:08.980292   PCIDeviceNo   <integer> = 0x000000000000000b (11)
+00:00:08.980292   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:08.980293   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:08.980293 
+00:00:08.980293 [/Devices/usb-ehci/0/Config/] (level 4)
+00:00:08.980294 
+00:00:08.980294 [/Devices/usb-ehci/0/LUN#0/] (level 4)
+00:00:08.980294   Driver <string>  = "VUSBRootHub" (cb=12)
+00:00:08.980295 
+00:00:08.980295 [/Devices/usb-ehci/0/LUN#0/Config/] (level 5)
+00:00:08.980295 
+00:00:08.980295 [/Devices/usb-ehci/0/LUN#999/] (level 4)
+00:00:08.980296   Driver <string>  = "MainStatus" (cb=11)
+00:00:08.980296 
+00:00:08.980296 [/Devices/usb-ehci/0/LUN#999/Config/] (level 5)
+00:00:08.980297   First                <integer> = 0x0000000000000000 (0)
+00:00:08.980297   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:08.980297   Last                 <integer> = 0x0000000000000000 (0)
+00:00:08.980298   iLedSet              <integer> = 0x0000000000000002 (2)
+00:00:08.980298 
+00:00:08.980298 [/Devices/usb-ohci/] (level 2)
+00:00:08.980299 
+00:00:08.980299 [/Devices/usb-ohci/0/] (level 3)
+00:00:08.980299   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:08.980300   PCIDeviceNo   <integer> = 0x0000000000000006 (6)
+00:00:08.980300   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:08.980300   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:08.980301 
+00:00:08.980301 [/Devices/usb-ohci/0/Config/] (level 4)
+00:00:08.980301 
+00:00:08.980301 [/Devices/usb-ohci/0/LUN#0/] (level 4)
+00:00:08.980302   Driver <string>  = "VUSBRootHub" (cb=12)
+00:00:08.980303 
+00:00:08.980303 [/Devices/usb-ohci/0/LUN#0/Config/] (level 5)
+00:00:08.980304 
+00:00:08.980304 [/Devices/usb-ohci/0/LUN#999/] (level 4)
+00:00:08.980304   Driver <string>  = "MainStatus" (cb=11)
+00:00:08.980304 
+00:00:08.980304 [/Devices/usb-ohci/0/LUN#999/Config/] (level 5)
+00:00:08.980305   First                <integer> = 0x0000000000000000 (0)
+00:00:08.980305   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:08.980306   Last                 <integer> = 0x0000000000000000 (0)
+00:00:08.980306   iLedSet              <integer> = 0x0000000000000001 (1)
+00:00:08.980306 
+00:00:08.980306 [/Devices/vga/] (level 2)
+00:00:08.980307 
+00:00:08.980307 [/Devices/vga/0/] (level 3)
+00:00:08.980308   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:08.980308   PCIDeviceNo   <integer> = 0x0000000000000002 (2)
+00:00:08.980308   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:08.980309   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:08.980309 
+00:00:08.980309 [/Devices/vga/0/Config/] (level 4)
+00:00:08.980310   3DEnabled             <integer> = 0x0000000000000000 (0)
+00:00:08.980311   CustomVideoModes      <integer> = 0x0000000000000000 (0)
+00:00:08.980311   FadeIn                <integer> = 0x0000000000000001 (1)
+00:00:08.980311   FadeOut               <integer> = 0x0000000000000001 (1)
+00:00:08.980312   HeightReduction       <integer> = 0x0000000000000000 (0)
+00:00:08.980312   LogoFile              <string>  = "" (cb=1)
+00:00:08.980312   LogoTime              <integer> = 0x0000000000000000 (0)
+00:00:08.980313   MonitorCount          <integer> = 0x0000000000000001 (1)
+00:00:08.980313   ShowBootMenu          <integer> = 0x0000000000000002 (2)
+00:00:08.980313   VMSVGA3dEnabled       <integer> = 0x0000000000000000 (0)
+00:00:08.980313   VMSVGAEnabled         <integer> = 0x0000000000000001 (1)
+00:00:08.980314   VMSVGAPciBarLayout    <integer> = 0x0000000000000001 (1)
+00:00:08.980314   VMSVGAPciId           <integer> = 0x0000000000000001 (1)
+00:00:08.980314   VRamSize              <integer> = 0x0000000001000000 (16 777 216, 16.0 MiB)
+00:00:08.980315   VmSvga3               <integer> = 0x0000000000000000 (0)
+00:00:08.980315   VmSvgaExposeLegacyVga <integer> = 0x0000000000000001 (1)
+00:00:08.980315 
+00:00:08.980316 [/Devices/vga/0/LUN#0/] (level 4)
+00:00:08.980316   Driver <string>  = "MainDisplay" (cb=12)
+00:00:08.980316 
+00:00:08.980316 [/Devices/vga/0/LUN#0/Config/] (level 5)
+00:00:08.980317 
+00:00:08.980317 [/Devices/vga/0/LUN#999/] (level 4)
+00:00:08.980317   Driver <string>  = "MainStatus" (cb=11)
+00:00:08.980318 
+00:00:08.980318 [/Devices/vga/0/LUN#999/Config/] (level 5)
+00:00:08.980318   First                <integer> = 0x0000000000000000 (0)
+00:00:08.980319   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:08.980319   Last                 <integer> = 0x0000000000000000 (0)
+00:00:08.980319   iLedSet              <integer> = 0x0000000000000000 (0)
+00:00:08.980320 
+00:00:08.980320 [/Devices/virtio-net/] (level 2)
+00:00:08.980320 
+00:00:08.980320 [/EM/] (level 1)
+00:00:08.980321   TripleFaultReset <integer> = 0x0000000000000000 (0)
+00:00:08.980321 
+00:00:08.980321 [/GCM/] (level 1)
+00:00:08.980321   MesaVmsvgaDrv <integer> = 0x0000000000000001 (1)
+00:00:08.980322 
+00:00:08.980322 [/GIM/] (level 1)
+00:00:08.980322   Provider <string>  = "KVM" (cb=4)
+00:00:08.980322 
+00:00:08.980323 [/HM/] (level 1)
+00:00:08.980324   64bitEnabled            <integer> = 0x0000000000000001 (1)
+00:00:08.980325   EnableLargePages        <integer> = 0x0000000000000001 (1)
+00:00:08.980325   EnableNestedPaging      <integer> = 0x0000000000000001 (1)
+00:00:08.980325   EnableUX                <integer> = 0x0000000000000001 (1)
+00:00:08.980326   EnableVPID              <integer> = 0x0000000000000001 (1)
+00:00:08.980326   Exclusive               <integer> = 0x0000000000000000 (0)
+00:00:08.980326   HMForced                <integer> = 0x0000000000000001 (1)
+00:00:08.980327   IBPBOnVMEntry           <integer> = 0x0000000000000000 (0)
+00:00:08.980328   IBPBOnVMExit            <integer> = 0x0000000000000000 (0)
+00:00:08.980329   L1DFlushOnSched         <integer> = 0x0000000000000001 (1)
+00:00:08.980329   L1DFlushOnVMEntry       <integer> = 0x0000000000000000 (0)
+00:00:08.980329   LovelyMesaDrvWorkaround <integer> = 0x0000000000000001 (1)
+00:00:08.980329   MDSClearOnSched         <integer> = 0x0000000000000001 (1)
+00:00:08.980330   MDSClearOnVMEntry       <integer> = 0x0000000000000000 (0)
+00:00:08.980330   SpecCtrlByHost          <integer> = 0x0000000000000000 (0)
+00:00:08.980330   SvmVirtVmsaveVmload     <integer> = 0x0000000000000000 (0)
+00:00:08.980331   UseNEMInstead           <integer> = 0x0000000000000000 (0)
+00:00:08.980331 
+00:00:08.980331 [/MM/] (level 1)
+00:00:08.980331   CanUseLargerHeap <integer> = 0x0000000000000000 (0)
+00:00:08.980332 
+00:00:08.980332 [/NEM/] (level 1)
+00:00:08.980332   Allow64BitGuests        <integer> = 0x0000000000000001 (1)
+00:00:08.980333   IBPBOnVMEntry           <integer> = 0x0000000000000000 (0)
+00:00:08.980333   IBPBOnVMExit            <integer> = 0x0000000000000000 (0)
+00:00:08.980333   L1DFlushOnSched         <integer> = 0x0000000000000001 (1)
+00:00:08.980334   L1DFlushOnVMEntry       <integer> = 0x0000000000000000 (0)
+00:00:08.980334   LovelyMesaDrvWorkaround <integer> = 0x0000000000000001 (1)
+00:00:08.980334   MDSClearOnSched         <integer> = 0x0000000000000001 (1)
+00:00:08.980335   MDSClearOnVMEntry       <integer> = 0x0000000000000000 (0)
+00:00:08.980335 
+00:00:08.980335 [/PDM/] (level 1)
+00:00:08.980335 
+00:00:08.980335 [/PDM/AsyncCompletion/] (level 2)
+00:00:08.980336 
+00:00:08.980336 [/PDM/AsyncCompletion/File/] (level 3)
+00:00:08.980336 
+00:00:08.980336 [/PDM/AsyncCompletion/File/BwGroups/] (level 4)
+00:00:08.980337 
+00:00:08.980337 [/PDM/BlkCache/] (level 2)
+00:00:08.980337   CacheSize <integer> = 0x0000000000500000 (5 242 880, 5.0 MiB)
+00:00:08.980338 
+00:00:08.980338 [/PDM/Devices/] (level 2)
+00:00:08.980338 
+00:00:08.980338 [/PDM/Drivers/] (level 2)
+00:00:08.980339 
+00:00:08.980339 [/PDM/Drivers/VBoxC/] (level 3)
+00:00:08.980339   Path <string>  = "VBoxC" (cb=6)
+00:00:08.980340 
+00:00:08.980340 [/PDM/NetworkShaper/] (level 2)
+00:00:08.980340 
+00:00:08.980340 [/PDM/NetworkShaper/BwGroups/] (level 3)
+00:00:08.980341 
+00:00:08.980341 [/TM/] (level 1)
+00:00:08.980341   UTCOffset <integer> = 0x0000000000000000 (0)
+00:00:08.980341 
+00:00:08.980341 [/USB/] (level 1)
+00:00:08.980342 
+00:00:08.980342 [/USB/HidMouse/] (level 2)
+00:00:08.980342 
+00:00:08.980342 [/USB/HidMouse/0/] (level 3)
+00:00:08.980343 
+00:00:08.980343 [/USB/HidMouse/0/Config/] (level 4)
+00:00:08.980343   Mode <string>  = "absolute" (cb=9)
+00:00:08.980344 
+00:00:08.980344 [/USB/HidMouse/0/LUN#0/] (level 4)
+00:00:08.980345   Driver <string>  = "MouseQueue" (cb=11)
+00:00:08.980345 
+00:00:08.980345 [/USB/HidMouse/0/LUN#0/AttachedDriver/] (level 5)
+00:00:08.980345   Driver <string>  = "MainMouse" (cb=10)
+00:00:08.980346 
+00:00:08.980346 [/USB/HidMouse/0/LUN#0/Config/] (level 5)
+00:00:08.980346   QueueSize <integer> = 0x0000000000000080 (128, 128 B)
+00:00:08.980347 
+00:00:08.980347 [/USB/USBProxy/] (level 2)
+00:00:08.980347 
+00:00:08.980347 [/USB/USBProxy/GlobalConfig/] (level 3)
+00:00:08.980348 
+00:00:08.980348 ********************* End of CFGM dump **********************
+00:00:08.980449 HM: HMR3Init: Attempting fall back to NEM: AMD-V is disabled in the BIOS (or by the host OS)
+00:00:08.980686 VMSetError: D:\tinderboxa\win-7.2\src\VBox\VMM\VMMR3\target-x86\NEMR3Native-win-x86.cpp(1730) int __cdecl nemR3NativeInit(struct VM *,bool,bool); rc=VERR_NEM_NOT_AVAILABLE
+00:00:08.980701 VMSetError: Not in a hypervisor partition (HVP=0)
+00:00:08.980717 NEM: NEMR3Init: Native init failed: VERR_NEM_NOT_AVAILABLE.
+00:00:08.980725 VMSetError: D:\tinderboxa\win-7.2\src\VBox\VMM\VMMR3\target-x86\HMR3-x86.cpp(679) int __cdecl HMR3Init(struct VM *); rc=VERR_SVM_DISABLED
+00:00:08.980727 VMSetError: AMD-V is disabled in the BIOS (or by the host OS)
+00:00:09.348754 ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={6ac83d89-6ee7-4e33-8ae6-b257b2e81be8} aComponent={ConsoleWrap} aText={Not in a hypervisor partition (HVP=0) (VERR_NEM_NOT_AVAILABLE).
+00:00:09.348766 AMD-V is disabled in the BIOS (or by the host OS) (VERR_SVM_DISABLED)}, preserve=false aResultDetail=-4053
+00:00:09.348967 Console: Machine state changed to 'PoweredOff'
+00:00:09.357341 Power up failed (vrc=VERR_SVM_DISABLED, hrc=E_FAIL (0X80004005))
+00:00:09.371677 GUI: Cannot notify guest about VM window in-focus event
+00:00:09.371975 GUI: Aborting startup due to power up progress issue detected...
+00:00:09.377664 GUI: UICommon: Handling aboutToQuit request..
+00:00:10.286243 GUI: UICommon: aboutToQuit request handled!
